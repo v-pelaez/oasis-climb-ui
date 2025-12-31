@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Oasis Climb</title>
-    <link rel="icon" href="src/favicon.png" type="image/png" sizes="32x32" />
-    <link rel="stylesheet" href="scss/custom.css" />
+    <link rel="icon" href="../assets/favicon.ico" type="image/png" sizes="32x32" />
+    <link rel="stylesheet" href="../scss/custom.css" />
     <script
       defer
-      src="bootstrap/dist/js/bootstrap.bundle.min.js"
+      src="../bootstrap/dist/js/bootstrap.bundle.min.js"
     ></script>
     <link
       rel="stylesheet"
@@ -22,9 +22,9 @@
         <!--Logo -->
         <a class="navbar-brand" href="index.html">
           <img
-            src="src/OasisClimblogo.png"
+            src="../assets/OasisClimb.svg"
             alt="OasisClimb"
-            style="width: 100%; max-height: 50px"
+            style="width: 100px"
           />
         </a>
         <!--Boton desplegable -->
@@ -58,6 +58,15 @@
                 >Registra tus marcas</a
               >
             </li>
+ <li class="nav-item">
+              <button
+                class="btn btn-primary"
+                data-bs-toggle="modal"
+                data-bs-target="#videoModal"
+              >
+                Retransmisión
+              </button>
+            </li>
           </ul>
           <!--Buscador -->
           <form class="nav item d-none d-md-flex flex-nowrap" role="search">
@@ -82,6 +91,45 @@
       </nav>
     </header>
     <div
+      class="modal fade"
+      id="videoModal"
+      data-bs-backdrop="static"
+      tabindex="-1"
+      aria-labelledby="videoModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Ultima retransmisión</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="ratio ratio-16x9">
+              <video controls>
+                <source src="../assets/5999648_Climbing_Wall_Sports_1920x1080.mp4" type="video/mp4" />
+                Tu navegador no soporta video.
+              </video>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Cerrar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
       class="container-fluid bg-primary text-dark-emphasis text-center mt-5 pt-5 mp-1 py-2 shadow"
     >
       <h5 class="">
@@ -89,7 +137,7 @@
       </h5>
     </div>
     <img
-      src="src/mountain-8488489_1280.jpg"
+      src="../assets/mountain-8488489_1280.jpg"
       class="w-100 overflow-hidden cabecera"
       alt=""
     />
