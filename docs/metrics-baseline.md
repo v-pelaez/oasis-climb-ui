@@ -114,7 +114,7 @@ Weight (bytes) of each file in `src/assets` before and after optimising. The ori
 - `aspira.webm` does not fit in 3 MB at 1080p with crf <= 38 (4.4 MB), so it goes down to 720p (crf 35); `construye` and `logra` fit at 1080p with crf 34.
 - `aboutus.webm` at crf 34-36 weighs 8.4-9.4 MB (no audio), hence crf 38.
 - Exact commands: `scripts/encode-videos.sh <folder-with-originals>` (ffmpeg, two-pass VP9) and `node scripts/optimize-images.mjs <folder-with-originals>` (`sharp`, WebP quality 80, thumbnails <= 800 px and headers <= 1920 px).
-- Images have `width`/`height`; those below the fold (news, the "About us" cover, the form header) have `loading="lazy"` y `decoding="async"`.
+- Images have `width`/`height`; those below the fold (news, the "About us" cover, the form header) have `loading="lazy"` and `decoding="async"`.
 
 ## Method (repeat identically in the final ticket)
 
