@@ -22,4 +22,12 @@ describe('SiteFooter', () => {
     // `@` is escaped in the message (vue-i18n reads it as a linked message otherwise)
     expect(input.attributes('placeholder')).toBe('correo@electronico.com')
   })
+
+  it('credits the photo sources with links', () => {
+    const wrapper = mount(SiteFooter)
+    const credits = wrapper.get('.site-footer-credits')
+    expect(credits.text()).toContain('Fotos:')
+    const hrefs = credits.findAll('a').map((a) => a.attributes('href'))
+    expect(hrefs).toEqual(['https://www.freepik.com', 'https://pixabay.com'])
+  })
 })

@@ -68,6 +68,22 @@ npm ci
 | `npm run test` | Run the Vitest suite once (`npx vitest run <path>` for a subset) |
 | `npm run format` | Format source files in `src/` with Prettier |
 
+## Credits
+
+The site's photographs are stock images, credited here and in the footer ("Photos: Freepik, Pixabay").
+
+| Image (`src/assets`) | Source | Licence |
+| :--- | :--- | :--- |
+| `rappel.webp` | Image by [Freepik](https://www.freepik.com) (original file name `hombre-fuerte-escalada-en-una-montana-con-equipo-de-seguridad.jpg`, EXIF copyright "Freepik Company S.L.") | [Freepik free licence](https://www.freepik.com/legal/terms-of-use): free use with attribution |
+| `snowmountain.webp` | [Pixabay](https://pixabay.com) (original `mountain-8488489_1280.jpg`) | [Pixabay Content Licence](https://pixabay.com/service/license-summary/): attribution not required, given anyway |
+| `thumbnails/climbing-2609319.webp` | [Pixabay](https://pixabay.com) (image 2609319) | Pixabay Content Licence |
+| `thumbnails/free-climbing-4196577.webp` | [Pixabay](https://pixabay.com) (image 4196577) | Pixabay Content Licence |
+| `thumbnails/mountain-climbing-1840220.webp` | [Pixabay](https://pixabay.com) (image 1840220) | Pixabay Content Licence |
+| `thumbnails/mountaineer-396533.webp` | [Pixabay](https://pixabay.com) (image 396533) | Pixabay Content Licence |
+| `thumbnails/snow-8033482.webp` | [Pixabay](https://pixabay.com) (image 8033482) | Pixabay Content Licence |
+
+The images were re-encoded to WebP and resized (see `scripts/optimize-images.mjs`). Sources were identified from the file names and metadata of the original files in the git history; `videoposter.webp` and the videos have no recorded stock source.
+
 ## License
 
 This project is licensed under the [MIT License](./LICENSE).
