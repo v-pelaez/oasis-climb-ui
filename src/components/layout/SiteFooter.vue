@@ -100,6 +100,23 @@ const email = ref('')
         <AppIcon name="github" size="1.25em" />
         Github
       </a>
+      <p class="site-footer-credits">
+        {{ t('footer.photosLabel') }}
+        <a
+          class="site-footer-link"
+          href="https://www.freepik.com"
+          target="_blank"
+          rel="noopener"
+          >Freepik</a
+        >,
+        <a
+          class="site-footer-link"
+          href="https://pixabay.com"
+          target="_blank"
+          rel="noopener"
+          >Pixabay</a
+        >
+      </p>
     </div>
   </footer>
 </template>
@@ -271,6 +288,12 @@ const email = ref('')
 .site-footer-legal {
   padding: var(--oc-space-4);
   border-top: 1px solid var(--oc-white);
+}
+
+.site-footer-credits {
+  margin: var(--oc-space-3) 0 0;
+  font-size: 0.8rem;
+  opacity: 0.85;
 }
 
 .site-footer-legal-text {

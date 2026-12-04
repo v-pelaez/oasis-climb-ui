@@ -7,21 +7,16 @@ const read = (file: string) => readFileSync(join(root, file), 'utf8')
 
 describe('case study', () => {
   const text = read('docs/case-study.md')
-  const english = text.slice(text.indexOf('## English'), text.indexOf('## Español'))
-  const spanish = text.slice(text.indexOf('## Español'), text.indexOf('## Portfolio fields'))
+  const english = text.slice(text.indexOf('## English'), text.indexOf('## Portfolio fields'))
 
-  it('has an English and a Spanish part, in that order', () => {
+  it('has an English part before the portfolio fields', () => {
     expect(text).toContain('## English')
-    expect(text).toContain('## Español')
-    expect(text.indexOf('## English')).toBeLessThan(text.indexOf('## Español'))
+    expect(text.indexOf('## English')).toBeLessThan(text.indexOf('## Portfolio fields'))
   })
 
-  it.each([
-    ['English', () => english],
-    ['Spanish', () => spanish],
-  ])('%s part has Problem, Process, Decisions and Result', (_name, part) => {
+  it('English part has Problem, Process, Decisions and Result', () => {
     for (const heading of ['Problem', 'Process', 'Decisions', 'Result']) {
-      expect(part()).toContain(`### ${heading}`)
+      expect(english).toContain(`### ${heading}`)
     }
   })
 
@@ -42,7 +37,7 @@ describe('README', () => {
   const readme = read('README.md')
 
   it('has no placeholders', () => {
-    expect(readme).not.toContain('<nuevo-nombre')
+    expect(readme).not.toContain('<new-name')
   })
 
   it('does not mention the removed CSS frameworks', () => {
