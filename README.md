@@ -83,3 +83,7 @@ The site's photographs are stock images, credited here and in the footer ("Photo
 | `thumbnails/snow-8033482.webp` | [Pixabay](https://pixabay.com) (image 8033482) | Pixabay Content Licence |
 
 The images were re-encoded to WebP and resized (see `scripts/optimize-images.mjs`). Sources were identified from the file names and metadata of the original files in the git history; `videoposter.webp` and the videos have no recorded stock source.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).
