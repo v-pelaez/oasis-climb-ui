@@ -10,7 +10,7 @@ export type SocialIcon = 'instagram' | 'facebook' | 'x' | 'github'
 export interface SocialLink {
   /** Brand name (not translated). */
   name: string
-  /** Empty while the profile does not exist: the footer shows a «no disponible» popover. */
+  /** Empty while the profile does not exist: the footer shows a "not available" popover. */
   url: string
   icon: SocialIcon
 }

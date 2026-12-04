@@ -196,7 +196,8 @@
     "emailPlaceholder": "email{'@'}example.com",
     "subscribe": "Subscribe",
     "legalTitle": "Legal information",
-    "legalText": "This work was produced by V. Peláez for academic purposes. All content is authored exclusively by V. Peláez. The work is non-commercial and does not seek any financial gain. The images used come from sources such as Flaticon and Freepik and are used in accordance with their free-use and attribution licences. Reproducing or distributing the content for commercial purposes without the author's explicit consent is prohibited. Proper attribution of the images, under the platforms' terms, is appreciated."
+    "legalText": "This work was produced by V. Peláez for academic purposes. All content is authored exclusively by V. Peláez. The work is non-commercial and does not seek any financial gain. The images used come from sources such as Flaticon and Freepik and are used in accordance with their free-use and attribution licences. Reproducing or distributing the content for commercial purposes without the author's explicit consent is prohibited. Proper attribution of the images, under the platforms' terms, is appreciated.",
+    "photosLabel": "Photos:"
   },
   "scrollTop": "Back to top"
 }
